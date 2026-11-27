@@ -109,6 +109,21 @@ This suggests a positive association between early user engagement and retention
 
 - `Product_Engagement_Retention_Analysis.sql` – Complete SQL analysis script.
 
+## Analysis Screenshots
+
+### 07. A/B Test Results
+[View A/B Test Results](07_AB_Test_Results.png)
+
+### 08. Retention Uplift
+[View Retention Uplift](08_Retention_Uplift.png)
+
+### 09. Guardrail Metrics
+[View Guardrail Metrics](09_Guardrail_Metrics.png)
+
+### 10. User Engagement vs D7 Retention
+[View Engagement vs Retention](10_Engagement_vs_Retention.png)
+
+
 ## Conclusion
 
 This project demonstrates how SQL can be used to analyze product engagement, measure user retention, evaluate experiments, and identify potential product improvements.
